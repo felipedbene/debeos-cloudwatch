@@ -11,7 +11,7 @@ heartbeat (that is the amazon-ssm-agent's job); it only ever calls
 PutMetricData. Self-contained: static mbedTLS, own HTTP/SigV4/JSON, bundled
 trust anchors."
 vendor			"DeBeOS"
-packager		"DeBeOS <https://github.com/felipedbene/haiku-mgmt-agent>"
+packager		"DeBeOS <https://github.com/felipedbene/debeos-cloudwatch>"
 copyrights		{ "2026 Felipe de Bene and DeBeOS contributors" }
 licenses		{ "MIT" }
 

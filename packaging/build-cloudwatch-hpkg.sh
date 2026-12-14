@@ -2,7 +2,7 @@
 # build-cloudwatch-hpkg.sh -- assemble and create debeos_cloudwatch-<ver>-<rev>-arm64.hpkg.
 #
 # The standalone CloudWatch host-metrics daemon (#119). Build first with:
-#   make cloudwatch && make strip-cloudwatch
+#   tools/build-mbedtls.sh && make && make strip
 #
 # Works two ways:
 #   * NATIVE (on a DeBeOS/Haiku arm64 box): the `package` tool is at
@@ -29,7 +29,7 @@ if [ -z "${PACKAGE_TOOL:-}" ]; then
 fi
 
 BIN=$ROOT/build/debeos-cloudwatch
-[ -f "$BIN" ] || { echo "no $BIN -- run make cloudwatch && make strip-cloudwatch first" >&2; exit 1; }
+[ -f "$BIN" ] || { echo "no $BIN -- run make && make strip first" >&2; exit 1; }
 [ -x "$PACKAGE_TOOL" ] || { echo "no package tool at $PACKAGE_TOOL" >&2; exit 1; }
 
 PKGROOT=$ROOT/build/pkgroot-cloudwatch
