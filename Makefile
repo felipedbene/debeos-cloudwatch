@@ -12,8 +12,8 @@
 #   CXX=<cross>-g++ STRIP=<cross>-strip
 
 MBEDTLS     ?= /boot/home/mbedtls-prefix
-CXX         ?= g++
-STRIP       ?= strip
+CXX         = g++
+STRIP       = strip
 
 SRC         := src/json.cpp src/util.cpp src/log.cpp src/http.cpp src/aws.cpp \
                src/metrics.cpp src/timesync.cpp src/cw_metrics_main.cpp
